@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Tela de Login</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container" id="loginContainer">
+    <h2>Login</h2>
+    <form id="loginForm">
+      <input type="text" id="login" placeholder="Login" required>
+      <input type="password" id="senha" placeholder="Senha" required>
+      <button type="submit">Entrar</button>
+    </form>
+    <p>Não tem conta? <a href="#" id="showCadastro">Cadastre-se</a></p>
+  </div>
+
+  <div class="container hidden" id="cadastroContainer">
+    <h2>Cadastro</h2>
+    <form id="cadastroForm">
+      <input type="text" id="novoLogin" placeholder="Novo login" required>
+      <input type="password" id="novaSenha" placeholder="Nova senha" required>
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p><a href="#" id="showLogin">Já tem conta? Fazer login</a></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
